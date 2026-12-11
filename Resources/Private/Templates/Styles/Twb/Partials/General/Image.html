@@ -1,0 +1,24 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+<f:comment>
+    Preview image of the classic layouts (default, card).
+    The image is cropped by TYPO3 to settings.layout.imageRatio, so every news has the same image height
+    (the CSS class ns-img + aspect-ratio keeps the box stable also for videos and SVG).
+    Arguments: newsItem, settings, class
+</f:comment>
+<f:switch expression="{settings.layout.imageRatio}">
+    <f:case value="original"><f:variable name="w" value="{f:if(condition: settings.media.maxWidth, then: settings.media.maxWidth, else: settings.list.media.image.width)}" /><f:variable name="h" value="{f:if(condition: settings.media.maxHeight, then: settings.media.maxHeight, else: '')}" /></f:case>
+    <f:case value="16x9"><f:variable name="w" value="960c" /><f:variable name="h" value="540c" /></f:case>
+    <f:case value="4x3"><f:variable name="w" value="960c" /><f:variable name="h" value="720c" /></f:case>
+    <f:case value="1x1"><f:variable name="w" value="800c" /><f:variable name="h" value="800c" /></f:case>
+    <f:defaultCase><f:variable name="w" value="960c" /><f:variable name="h" value="640c" /></f:defaultCase>
+</f:switch>
+<f:if condition="{newsItem.mediaPreviews.0}">
+    <f:then>
+        <f:media class="ns-img img-responsive {class}" file="{newsItem.mediaPreviews.0}" title="{newsItem.mediaPreviews.0.originalResource.title}" alt="{f:if(condition: newsItem.mediaPreviews.0.originalResource.alternative, then: newsItem.mediaPreviews.0.originalResource.alternative, else: newsItem.title)}" loading="lazy" decoding="async" width="{w}" height="{h}" />
+    </f:then>
+    <f:else if="{settings.displayDummyIfNoMedia}">
+        <f:image class="ns-img img-dummy img-responsive {class}" src="{settings.list.media.dummyImage}" alt="" loading="lazy" width="{w}" height="{h}" />
+    </f:else>
+</f:if>
+</html>

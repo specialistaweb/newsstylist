@@ -1,0 +1,76 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+<f:comment>
+    Wraps the news items of one plugin and loads only the assets that this plugin needs.
+    Arguments: items, settings, contentObjectData
+</f:comment>
+<f:variable name="layout" value="{f:if(condition: settings.layout.name, then: settings.layout.name, else: 'default')}" />
+<f:variable name="modern" value="0" />
+<f:switch expression="{layout}">
+    <f:case value="magazine"><f:variable name="modern" value="1" /></f:case>
+    <f:case value="overlay"><f:variable name="modern" value="1" /></f:case>
+    <f:case value="bento"><f:variable name="modern" value="1" /></f:case>
+    <f:case value="timeline"><f:variable name="modern" value="1" /></f:case>
+    <f:case value="press"><f:variable name="modern" value="1" /></f:case>
+    <f:defaultCase></f:defaultCase>
+</f:switch>
+
+<f:variable name="ratio" value="{f:if(condition: settings.layout.imageRatio, then: settings.layout.imageRatio, else: '3x2')}" />
+<f:asset.css identifier="newsstylist" href="EXT:newsstylist/Resources/Public/Css/newsstylist.min.css" />
+
+<f:if condition="{modern}">
+    <f:then>
+        <div class="nsl nsl-{layout} nsl-cols-{f:if(condition: settings.layout.menuCardItems, then: settings.layout.menuCardItems, else: 3)}" id="news-container-{contentObjectData.uid}">
+            <f:for each="{items}" as="newsItem" iteration="iterator">
+                <f:render partial="List/Item" arguments="{newsItem: newsItem, settings: settings, iterator: iterator}" />
+            </f:for>
+        </div>
+    </f:then>
+    <f:else if="{settings.swiper.activate} && {layout} != 'newsletter-plain'">
+        <f:asset.css identifier="newsstylist-swiper" href="EXT:newsstylist/Resources/Public/Css/swiper-bundle.min.css" />
+        <f:asset.script identifier="newsstylist-swiper" src="EXT:newsstylist/Resources/Public/JavaScript/swiper-bundle.min.js" defer="1" />
+        <f:asset.script identifier="newsstylist" src="EXT:newsstylist/Resources/Public/JavaScript/newsstylist.min.js" defer="1" />
+        <f:variable name="scroll" value="{f:if(condition: '{settings.swiper.scroll} == \'horizontal\'', then: 'responsive', else: settings.swiper.scroll)}" />
+        <div class="ns-modern swiper swiper-container ns-ratio-{ratio} layout-{layout} news-list-view card-menu card-menu-align-left card-menu-columns-{settings.layout.menuCardItems}"
+             id="news-container-{contentObjectData.uid}"
+             data-ns-swiper="{f:if(condition: scroll, then: scroll, else: 'responsive')}"
+             data-ns-items="{f:if(condition: settings.swiper.itemsPerSlide, then: settings.swiper.itemsPerSlide, else: 3)}"
+             data-ns-autoplay="{f:if(condition: settings.swiper.autoplay, then: 1, else: 0)}"
+             data-ns-delay="{f:if(condition: settings.swiper.delay, then: settings.swiper.delay, else: 2000)}"
+             data-ns-speed="{f:if(condition: settings.swiper.speed, then: settings.swiper.speed, else: 1200)}"
+             data-ns-mousewheel="{f:if(condition: settings.swiper.mousewheel, then: 1, else: 0)}"
+             data-ns-keyboard="{f:if(condition: settings.swiper.keyboard, then: 1, else: 0)}">
+            <div class="swiper-wrapper swiper-scroll-{scroll}">
+                <f:for each="{items}" as="newsItem" iteration="iterator">
+                    <f:render partial="List/Item" arguments="{newsItem: newsItem, settings: settings, iterator: iterator}" />
+                </f:for>
+            </div>
+            <f:if condition="{settings.swiper.showarrows} || {settings.swiper.shownavigation}">
+                <f:if condition="{settings.swiper.controlsposition} == 'inside'">
+                    <f:then><f:render section="controls" arguments="{settings: settings}" /></f:then>
+                    <f:else><div class="swiper-controls"><f:render section="controls" arguments="{settings: settings}" /></div></f:else>
+                </f:if>
+            </f:if>
+        </div>
+    </f:else>
+    <f:else>
+        <div class="{f:if(condition: '{layout} != \'newsletter-plain\'', then: 'ns-modern ')}ns-ratio-{ratio} layout-{layout} news-list-view card-menu card-menu-align-left card-menu-columns-{settings.layout.menuCardItems}" id="news-container-{contentObjectData.uid}">
+            <f:for each="{items}" as="newsItem" iteration="iterator">
+                <f:render partial="List/Item" arguments="{newsItem: newsItem, settings: settings, iterator: iterator}" />
+            </f:for>
+        </div>
+    </f:else>
+</f:if>
+
+<f:section name="controls">
+    <f:if condition="{settings.swiper.showarrows}">
+        <button type="button" class="swiper-button-prev" aria-label="{f:translate(key: 'LLL:EXT:newsstylist/Resources/Private/Language/locallang.xlf:swiper.previous')}"></button>
+    </f:if>
+    <f:if condition="{settings.swiper.shownavigation}">
+        <div class="swiper-pagination"></div>
+    </f:if>
+    <f:if condition="{settings.swiper.showarrows}">
+        <button type="button" class="swiper-button-next" aria-label="{f:translate(key: 'LLL:EXT:newsstylist/Resources/Private/Language/locallang.xlf:swiper.next')}"></button>
+    </f:if>
+</f:section>
+</html>

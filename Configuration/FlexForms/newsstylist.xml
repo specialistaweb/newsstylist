@@ -1,396 +1,399 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<extra>
+<T3DataStructure>
     <ROOT>
-        <TCEforms>
-            <sheetTitle>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_tab.newsstylist</sheetTitle>
-        </TCEforms>
-				<type>array</type>
-	<el>
-          <settings.layout.name>
-             <TCEforms>
-             <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name</label>
-					   <config>
-								<type>select</type>
-								<renderType>selectSingle</renderType>
-								<items>
-									<numIndex index="0">
-										<numIndex index="0">Default</numIndex>
-										<numIndex index="1">default</numIndex>
-									</numIndex>
-									<numIndex index="1">
-										<numIndex index="0">Newsletter plain output</numIndex>
-										<numIndex index="1">newsletter-plain</numIndex>
-									</numIndex>
-									<numIndex index="2">
-										<numIndex index="0">Cards (menu card style)</numIndex>
-										<numIndex index="1">card</numIndex>
-									</numIndex>
-									<numIndex index="3">
-										<numIndex index="0">Carousel</numIndex>
-										<numIndex index="1">carousel</numIndex>
-									</numIndex>
-									<numIndex index="4">
-										<numIndex index="0">Carousel big text centered</numIndex>
-										<numIndex index="1">carousel-bigtext</numIndex>
-									</numIndex>
-								</items>
-                 </config>
-              </TCEforms>
-          </settings.layout.name>
-
-          <settings.layout.menuCardItems> 
-             <TCEforms>
-               <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_menuCardItems</label>
-		<config>
-								<type>select</type>
-								<renderType>selectSingle</renderType>
-								<items>
-									<numIndex index="0">
-										<numIndex index="0">Default</numIndex>
-										<numIndex index="1">1</numIndex>
-									</numIndex>
-									<numIndex index="1">
-										<numIndex index="0">1</numIndex>
-										<numIndex index="1">1</numIndex>
-									</numIndex>
-									<numIndex index="2">
-										<numIndex index="0">2</numIndex>
-										<numIndex index="1">2</numIndex>
-									</numIndex>
-									<numIndex index="3">
-										<numIndex index="0">3</numIndex>
-										<numIndex index="1">3</numIndex>
-									</numIndex>
-									<numIndex index="4">
-										<numIndex index="0">4</numIndex>
-										<numIndex index="1">4</numIndex>
-									</numIndex>
-                                                                        <numIndex index="5">
-                                                                                <numIndex index="0">5</numIndex>
-                                                                                <numIndex index="1">5</numIndex>
-                                                                        </numIndex>
-                                                                        <numIndex index="6">
-                                                                                <numIndex index="0">6</numIndex>
-                                                                                <numIndex index="1">6</numIndex>
-                                                                        </numIndex>
-								</items>
-                 </config>
-              </TCEforms>
-            </settings.layout.menuCardItems> 
-          <settings.layout.colText>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_colText</label>
-                    <config>
-								<type>select</type>
-								<renderType>selectSingle</renderType>
-								<items>
-									<numIndex index="0">
-										<numIndex index="0">Default (col-md-9)</numIndex>
-										<numIndex index="1">col-md-9</numIndex>
-									</numIndex>
-									<numIndex index="1">
-										<numIndex index="0">col-md-1</numIndex>
-										<numIndex index="1">col-md-1</numIndex>
-									</numIndex>
-									<numIndex index="2">
-										<numIndex index="0">col-md-2</numIndex>
-										<numIndex index="1">col-md-2</numIndex>
-									</numIndex>
-									<numIndex index="3">
-										<numIndex index="0">col-md-3</numIndex>
-										<numIndex index="1">col-md-3</numIndex>
-									</numIndex>
-									<numIndex index="4">
-										<numIndex index="0">col-md-4</numIndex>
-										<numIndex index="1">col-md-4</numIndex>
-									</numIndex>
-									<numIndex index="5">
-										<numIndex index="0">col-md-5</numIndex>
-										<numIndex index="1">col-md-5</numIndex>
-									</numIndex>
-									<numIndex index="6">
-										<numIndex index="0">col-md-6</numIndex>
-										<numIndex index="1">col-md-6</numIndex>
-									</numIndex>
-									<numIndex index="7">
-										<numIndex index="0">col-md-7</numIndex>
-										<numIndex index="1">col-md-7</numIndex>
-									</numIndex>
-									<numIndex index="8">
-										<numIndex index="0">col-md-8</numIndex>
-										<numIndex index="1">col-md-8</numIndex>
-									</numIndex>
-									<numIndex index="9">
-										<numIndex index="0">col-md-9</numIndex>
-										<numIndex index="1">col-md-9</numIndex>
-									</numIndex>
-									<numIndex index="10">
-										<numIndex index="0">col-md-10</numIndex>
-										<numIndex index="1">col-md-10</numIndex>
-									</numIndex>
-									<numIndex index="11">
-										<numIndex index="0">col-md-11</numIndex>
-										<numIndex index="1">col-md-11</numIndex>
-									</numIndex>
-									<numIndex index="12">
-										<numIndex index="0">col-md-12</numIndex>
-										<numIndex index="1">col-md-12</numIndex>
-									</numIndex>
-								</items>
-                    </config>
-                </TCEforms>
-            </settings.layout.colText>
+        <sheetTitle>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_tab.newsstylist</sheetTitle>
+        <type>array</type>
+        <el>
+            <settings.layout.name>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name</label>
+                <config>
+                    <type>select</type>
+                    <renderType>selectSingle</renderType>
+                    <items>
+                        <numIndex index="0">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name.default</label>
+                            <value>default</value>
+                        </numIndex>
+                        <numIndex index="1">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name.card</label>
+                            <value>card</value>
+                        </numIndex>
+                        <numIndex index="2">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name.carousel</label>
+                            <value>carousel</value>
+                        </numIndex>
+                        <numIndex index="3">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name.carousel-bigtext</label>
+                            <value>carousel-bigtext</value>
+                        </numIndex>
+                        <numIndex index="4">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name.newsletter-plain</label>
+                            <value>newsletter-plain</value>
+                        </numIndex>
+                        <numIndex index="5">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name.magazine</label>
+                            <value>magazine</value>
+                        </numIndex>
+                        <numIndex index="6">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name.overlay</label>
+                            <value>overlay</value>
+                        </numIndex>
+                        <numIndex index="7">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name.bento</label>
+                            <value>bento</value>
+                        </numIndex>
+                        <numIndex index="8">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name.timeline</label>
+                            <value>timeline</value>
+                        </numIndex>
+                        <numIndex index="9">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_name.press</label>
+                            <value>press</value>
+                        </numIndex>
+                    </items>
+                    <default>default</default>
+                </config>
+            </settings.layout.name>
+            <settings.layout.menuCardItems>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_menuCardItems</label>
+                <config>
+                    <type>select</type>
+                    <renderType>selectSingle</renderType>
+                    <items>
+                        <numIndex index="0">
+                            <label>1</label>
+                            <value>1</value>
+                        </numIndex>
+                        <numIndex index="1">
+                            <label>2</label>
+                            <value>2</value>
+                        </numIndex>
+                        <numIndex index="2">
+                            <label>3</label>
+                            <value>3</value>
+                        </numIndex>
+                        <numIndex index="3">
+                            <label>4</label>
+                            <value>4</value>
+                        </numIndex>
+                        <numIndex index="4">
+                            <label>5</label>
+                            <value>5</value>
+                        </numIndex>
+                        <numIndex index="5">
+                            <label>6</label>
+                            <value>6</value>
+                        </numIndex>
+                    </items>
+                    <default>1</default>
+                </config>
+            </settings.layout.menuCardItems>
+            <settings.layout.imageRatio>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_imageRatio</label>
+                <config>
+                    <type>select</type>
+                    <renderType>selectSingle</renderType>
+                    <items>
+                        <numIndex index="0">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_imageRatio.3x2</label>
+                            <value>3x2</value>
+                        </numIndex>
+                        <numIndex index="1">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_imageRatio.16x9</label>
+                            <value>16x9</value>
+                        </numIndex>
+                        <numIndex index="2">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_imageRatio.4x3</label>
+                            <value>4x3</value>
+                        </numIndex>
+                        <numIndex index="3">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_imageRatio.1x1</label>
+                            <value>1x1</value>
+                        </numIndex>
+                        <numIndex index="4">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_imageRatio.original</label>
+                            <value>original</value>
+                        </numIndex>
+                    </items>
+                    <default>3x2</default>
+                </config>
+            </settings.layout.imageRatio>
             <settings.layout.colImage>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_colImage</label>
-                    <config>
-								<type>select</type>
-								<renderType>selectSingle</renderType>
-								<items>
-									<numIndex index="0">
-										<numIndex index="0">Default (col-md-3)</numIndex>
-										<numIndex index="1">col-md-3</numIndex>
-									</numIndex>
-									<numIndex index="1">
-										<numIndex index="0">col-md-1</numIndex>
-										<numIndex index="1">col-md-1</numIndex>
-									</numIndex>
-									<numIndex index="2">
-										<numIndex index="0">col-md-2</numIndex>
-										<numIndex index="1">col-md-2</numIndex>
-									</numIndex>
-									<numIndex index="3">
-										<numIndex index="0">col-md-3</numIndex>
-										<numIndex index="1">col-md-3</numIndex>
-									</numIndex>
-									<numIndex index="4">
-										<numIndex index="0">col-md-4</numIndex>
-										<numIndex index="1">col-md-4</numIndex>
-									</numIndex>
-									<numIndex index="5">
-										<numIndex index="0">col-md-5</numIndex>
-										<numIndex index="1">col-md-5</numIndex>
-									</numIndex>
-									<numIndex index="6">
-										<numIndex index="0">col-md-6</numIndex>
-										<numIndex index="1">col-md-6</numIndex>
-									</numIndex>
-									<numIndex index="7">
-										<numIndex index="0">col-md-7</numIndex>
-										<numIndex index="1">col-md-7</numIndex>
-									</numIndex>
-									<numIndex index="8">
-										<numIndex index="0">col-md-8</numIndex>
-										<numIndex index="1">col-md-8</numIndex>
-									</numIndex>
-									<numIndex index="9">
-										<numIndex index="0">col-md-9</numIndex>
-										<numIndex index="1">col-md-9</numIndex>
-									</numIndex>
-									<numIndex index="10">
-										<numIndex index="0">col-md-10</numIndex>
-										<numIndex index="1">col-md-10</numIndex>
-									</numIndex>
-									<numIndex index="11">
-										<numIndex index="0">col-md-11</numIndex>
-										<numIndex index="1">col-md-11</numIndex>
-									</numIndex>
-									<numIndex index="12">
-										<numIndex index="0">col-md-12</numIndex>
-										<numIndex index="1">col-md-12</numIndex>
-									</numIndex>
-								</items>
-
-                    </config>
-                </TCEforms>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_colImage</label>
+                <config>
+                    <type>select</type>
+                    <renderType>selectSingle</renderType>
+                    <items>
+                        <numIndex index="0">
+                            <label>col-md-1</label>
+                            <value>col-md-1</value>
+                        </numIndex>
+                        <numIndex index="1">
+                            <label>col-md-2</label>
+                            <value>col-md-2</value>
+                        </numIndex>
+                        <numIndex index="2">
+                            <label>col-md-3</label>
+                            <value>col-md-3</value>
+                        </numIndex>
+                        <numIndex index="3">
+                            <label>col-md-4</label>
+                            <value>col-md-4</value>
+                        </numIndex>
+                        <numIndex index="4">
+                            <label>col-md-5</label>
+                            <value>col-md-5</value>
+                        </numIndex>
+                        <numIndex index="5">
+                            <label>col-md-6</label>
+                            <value>col-md-6</value>
+                        </numIndex>
+                        <numIndex index="6">
+                            <label>col-md-7</label>
+                            <value>col-md-7</value>
+                        </numIndex>
+                        <numIndex index="7">
+                            <label>col-md-8</label>
+                            <value>col-md-8</value>
+                        </numIndex>
+                        <numIndex index="8">
+                            <label>col-md-9</label>
+                            <value>col-md-9</value>
+                        </numIndex>
+                        <numIndex index="9">
+                            <label>col-md-10</label>
+                            <value>col-md-10</value>
+                        </numIndex>
+                        <numIndex index="10">
+                            <label>col-md-11</label>
+                            <value>col-md-11</value>
+                        </numIndex>
+                        <numIndex index="11">
+                            <label>col-md-12</label>
+                            <value>col-md-12</value>
+                        </numIndex>
+                    </items>
+                    <default>col-md-3</default>
+                </config>
             </settings.layout.colImage>
+            <settings.layout.colText>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_colText</label>
+                <config>
+                    <type>select</type>
+                    <renderType>selectSingle</renderType>
+                    <items>
+                        <numIndex index="0">
+                            <label>col-md-1</label>
+                            <value>col-md-1</value>
+                        </numIndex>
+                        <numIndex index="1">
+                            <label>col-md-2</label>
+                            <value>col-md-2</value>
+                        </numIndex>
+                        <numIndex index="2">
+                            <label>col-md-3</label>
+                            <value>col-md-3</value>
+                        </numIndex>
+                        <numIndex index="3">
+                            <label>col-md-4</label>
+                            <value>col-md-4</value>
+                        </numIndex>
+                        <numIndex index="4">
+                            <label>col-md-5</label>
+                            <value>col-md-5</value>
+                        </numIndex>
+                        <numIndex index="5">
+                            <label>col-md-6</label>
+                            <value>col-md-6</value>
+                        </numIndex>
+                        <numIndex index="6">
+                            <label>col-md-7</label>
+                            <value>col-md-7</value>
+                        </numIndex>
+                        <numIndex index="7">
+                            <label>col-md-8</label>
+                            <value>col-md-8</value>
+                        </numIndex>
+                        <numIndex index="8">
+                            <label>col-md-9</label>
+                            <value>col-md-9</value>
+                        </numIndex>
+                        <numIndex index="9">
+                            <label>col-md-10</label>
+                            <value>col-md-10</value>
+                        </numIndex>
+                        <numIndex index="10">
+                            <label>col-md-11</label>
+                            <value>col-md-11</value>
+                        </numIndex>
+                        <numIndex index="11">
+                            <label>col-md-12</label>
+                            <value>col-md-12</value>
+                        </numIndex>
+                    </items>
+                    <default>col-md-9</default>
+                </config>
+            </settings.layout.colText>
             <settings.layout.headLineOnTop>
-				<TCEforms>
-					<label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_headLineOnTop</label>
-						<config>
-							<type>check</type>
-						</config>
-				 </TCEforms>
-		  </settings.layout.headLineOnTop>
-         
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_headLineOnTop</label>
+                <config>
+                    <type>check</type>
+                    <default>0</default>
+                </config>
+            </settings.layout.headLineOnTop>
             <settings.layout.additionalInfoFirst>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_additionalInfoFirst</label>
-						<config>
-							<type>check</type>
-						</config>
-                </TCEforms>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_additionalInfoFirst</label>
+                <config>
+                    <type>check</type>
+                    <default>0</default>
+                </config>
             </settings.layout.additionalInfoFirst>
-            <settings.show.extraInfo>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_extraInfo</label>
-						<config>
-							<type>check</type>
-                            <default>1</default>
-						</config>
-                </TCEforms>
-            </settings.show.extraInfo>
-            <settings.show.extraIcons>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_extraIcons</label>
-						<config>
-							<type>check</type>
-                            <default>1</default>
-						</config>
-                </TCEforms>
-            </settings.show.extraIcons>
-            <settings.show.extraTime>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_extraTime</label>
-						<config>
-							<type>check</type>
-                            				<default>1</default>
-						</config>
-                </TCEforms>
-            </settings.show.extraTime>
-            <settings.layout.dateFormat>
-                <TCEforms>                 
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_dateFormat</label>
-                    <config>
-                        <type>input</type>
-                        <size>20</size>
-                        <eval>string</eval>
-                        <default>%d-%m-%Y %H:%M</default>
-                    </config>
-                </TCEforms>
-            </settings.layout.dateFormat>
-            <settings.show.Author>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_author</label>
-						<config>
-							<type>check</type>
-                            				<default>1</default>
-						</config>
-                </TCEforms>
-            </settings.show.Author>
-            <settings.show.Categories>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_categories</label>
-						<config>
-							<type>check</type>
-                            <default>1</default>
-						</config>
-                </TCEforms>
-            </settings.show.Categories>
-            <settings.show.Tags>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_tags</label>
-						<config>
-							<type>check</type>
-                            <default>1</default>
-						</config>
-                </TCEforms>
-            </settings.show.Tags>
-             <settings.layout.imageRight>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_imageRight</label>
-						<config>
-							<type>check</type>
-						</config>
-                </TCEforms>
+            <settings.layout.imageRight>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_imageRight</label>
+                <config>
+                    <type>check</type>
+                    <default>0</default>
+                </config>
             </settings.layout.imageRight>
             <settings.show.headLine>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_headLine</label>
-						<config>
-							<type>check</type>
-                            <default>1</default>
-						</config>
-                </TCEforms>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_headLine</label>
+                <config>
+                    <type>check</type>
+                    <default>1</default>
+                </config>
             </settings.show.headLine>
             <settings.show.Image>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_Image</label>
-						<config>
-							<type>check</type>
-                            <default>1</default>
-						</config>
-                </TCEforms>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_Image</label>
+                <config>
+                    <type>check</type>
+                    <default>1</default>
+                </config>
             </settings.show.Image>
-            <settings.displayDummyIfNoMedia>         
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.displayDummyIfNoMedia</label>
-						<config>
-							<type>check</type>
-                            <default>1</default>
-						</config>
-                </TCEforms>
+            <settings.displayDummyIfNoMedia>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.displayDummyIfNoMedia</label>
+                <config>
+                    <type>check</type>
+                    <default>1</default>
+                </config>
             </settings.displayDummyIfNoMedia>
             <settings.show.lead>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_lead</label>
-						<config>
-							<type>check</type>
-				                        <default>1</default>
-						</config>
-                </TCEforms>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_lead</label>
+                <config>
+                    <type>check</type>
+                    <default>1</default>
+                </config>
             </settings.show.lead>
+            <settings.show.extraInfo>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_extraInfo</label>
+                <config>
+                    <type>check</type>
+                    <default>1</default>
+                </config>
+            </settings.show.extraInfo>
+            <settings.show.extraIcons>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_extraIcons</label>
+                <config>
+                    <type>check</type>
+                    <default>1</default>
+                </config>
+            </settings.show.extraIcons>
+            <settings.show.extraTime>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_extraTime</label>
+                <config>
+                    <type>check</type>
+                    <default>1</default>
+                </config>
+            </settings.show.extraTime>
+            <settings.layout.dateFormat>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_dateFormat</label>
+                <config>
+                    <type>input</type>
+                    <size>20</size>
+                    <max>255</max>
+                    <eval>trim</eval>
+                    <default>%d-%m-%Y %H:%M</default>
+                </config>
+            </settings.layout.dateFormat>
+            <settings.show.Author>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_author</label>
+                <config>
+                    <type>check</type>
+                    <default>1</default>
+                </config>
+            </settings.show.Author>
+            <settings.show.Categories>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_categories</label>
+                <config>
+                    <type>check</type>
+                    <default>1</default>
+                </config>
+            </settings.show.Categories>
+            <settings.show.Tags>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_tags</label>
+                <config>
+                    <type>check</type>
+                    <default>1</default>
+                </config>
+            </settings.show.Tags>
             <settings.show.moreLink>
-				<TCEforms>
-					<label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_moreLink</label>
-						<config>
-							<type>check</type>
-                            <default>1</default>
-						</config>
-				 </TCEforms>
-		  </settings.show.moreLink>  
-          <settings.layout.moreLink>
-             <TCEforms>
-             <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_moreLink</label>
-					   <config>
-								<type>select</type>
-								<renderType>selectSingle</renderType>
-								<items>
-									<numIndex index="0">
-										<numIndex index="0">Button</numIndex>
-										<numIndex index="1">button</numIndex>
-									</numIndex>
-									<numIndex index="1">
-										<numIndex index="0">Text only</numIndex>
-										<numIndex index="1">text</numIndex>
-									</numIndex>
-								</items>
-                 </config>
-              </TCEforms>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.show_moreLink</label>
+                <config>
+                    <type>check</type>
+                    <default>1</default>
+                </config>
+            </settings.show.moreLink>
+            <settings.layout.moreLink>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_moreLink</label>
+                <config>
+                    <type>select</type>
+                    <renderType>selectSingle</renderType>
+                    <items>
+                        <numIndex index="0">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_moreLink.button</label>
+                            <value>button</value>
+                        </numIndex>
+                        <numIndex index="1">
+                            <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.layout_moreLink.text</label>
+                            <value>text</value>
+                        </numIndex>
+                    </items>
+                    <default>button</default>
+                </config>
             </settings.layout.moreLink>
             <settings.layout.moreLinkLabel>
-                <TCEforms>                 
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.moreLinkLabel</label>
-                    <config>
-                        <type>input</type>
-                        <size>30</size>
-                        <eval>string</eval>
-                        <default></default>
-                    </config>
-                </TCEforms>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.moreLinkLabel</label>
+                <config>
+                    <type>input</type>
+                    <size>30</size>
+                    <max>255</max>
+                    <eval>trim</eval>
+                    <default></default>
+                </config>
             </settings.layout.moreLinkLabel>
-           <settings.svgicon.width>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.svgicon_width</label>
-                    <config>
-                        <type>input</type>
-                        <size>2</size>
-                        <eval>int</eval>
-                        <default>18</default>
-                    </config>
-                </TCEforms>
+            <settings.svgicon.width>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.svgicon_width</label>
+                <config>
+                    <type>number</type>
+                    <size>6</size>
+                    <default>18</default>
+                    <range>
+                        <lower>8</lower>
+                        <upper>64</upper>
+                    </range>
+                </config>
             </settings.svgicon.width>
             <settings.svgicon.height>
-                <TCEforms>
-                    <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.svgicon_height</label>
-                    <config>
-                        <type>input</type>
-                        <size>2</size>
-                        <eval>int</eval>
-                        <default>18</default>
-                    </config>
-                </TCEforms>
-            </settings.svgicon.height>	
-	</el>
+                <label>LLL:EXT:newsstylist/Resources/Private/Language/locallang_be.xlf:flexforms_newsstylist.svgicon_height</label>
+                <config>
+                    <type>number</type>
+                    <size>6</size>
+                    <default>18</default>
+                    <range>
+                        <lower>8</lower>
+                        <upper>64</upper>
+                    </range>
+                </config>
+            </settings.svgicon.height>
+        </el>
     </ROOT>
-</extra>
+</T3DataStructure>

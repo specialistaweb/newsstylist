@@ -1,8 +1,25 @@
 {
     "name": "specialistaweb/newsstylist",
     "type": "typo3-cms-extension",
-    "minimum-stability":"dev",
-    "description": "News stylist - Extends news system, list view, with 5 layouts and several options to repositioning the objects; swiperlider included.",
+    "description": "News StyList - list view layouts for EXT:news: default, cards, carousel, newsletter, magazine, overlay cards, bento, timeline and press list, with several display options and an optional Swiper slider.",
+    "keywords": [
+        "TYPO3",
+        "extension",
+        "news",
+        "list",
+        "layout",
+        "template",
+        "card",
+        "carousel",
+        "slider",
+        "swiper",
+        "magazine",
+        "bento",
+        "timeline",
+        "newsletter"
+    ],
+    "homepage": "https://typo3.specialistaweb.it/development/newsstylist",
+    "license": "GPL-2.0-or-later",
     "authors": [
         {
             "name": "Alessandro Tuveri",
@@ -10,37 +27,21 @@
         },
         {
             "name": "Giulia Tuveri",
+            "email": "gt@specialistaweb.it",
             "role": "Developer"
         }
     ],
-    "keywords": [
-        "TYPO3",
-        "extension",
-        "article",
-        "news",
-        "list",
-        "slider",
-        "swiper",
-        "layout",
-        "template",
-	"styles",
-	"carousel",
-	"card",
-	"coverflow",
-	"newsletter",
-	"text"
-    ],
-    "homepage": "https://typo3.specialistaweb.it/development/newsstylist",
-    "license": [
-        "GPL-2.0-or-later"
-    ],
     "require": {
-        "georgringer/news": ">= 14.0 < 14.0.99",
-        "bk2k/bootstrap-package": ">= 16.0 < 16.0.99"
+        "php": "^8.1",
+        "bk2k/bootstrap-package": "^15.0 || ^16.0",
+        "georgringer/news": "^13.0 || ^14.0",
+        "typo3/cms-core": "^12.4 || ^13.4 || ^14.3",
+        "typo3/cms-fluid": "^12.4 || ^13.4 || ^14.3",
+        "typo3/cms-frontend": "^12.4 || ^13.4 || ^14.3"
     },
     "autoload": {
         "psr-4": {
-            "SpecialistaWeb\\Newsstylist\\": "Classes"
+            "SpecialistaWeb\\Newsstylist\\": "Classes/"
         }
     },
     "extra": {

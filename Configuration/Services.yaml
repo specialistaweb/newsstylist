@@ -6,16 +6,9 @@ services:
 
   SpecialistaWeb\Newsstylist\:
     resource: '../Classes/*'
-    exclude: '../Classes/Domain/Model/*'
 
-  SpecialistaWeb\Newsstylist\Hooks\NewsStylist12:
+  SpecialistaWeb\Newsstylist\EventListener\AddFlexFormSheets:
     tags:
       - name: event.listener
-        identifier: 'newsstylist-flexformhook'
-        event: TYPO3\CMS\Core\Configuration\Event\AfterFlexFormDataStructureParsedEvent
-
-  SpecialistaWeb\Newsstylist\EventListener\ModifyFlexformEvent:
-    tags:
-      - name: event.listener
-        identifier: 'newsstylist-flexParsing'
+        identifier: 'newsstylist-flexform-sheets'
         event: TYPO3\CMS\Core\Configuration\Event\AfterFlexFormDataStructureParsedEvent

@@ -1,17 +1,16 @@
 <html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
-	  xmlns:n="http://typo3.org/ns/GeorgRinger/News/ViewHelpers"
-	  data-namespace-typo3-fluid="true">
-<!-- Partials/List/Item.html - switch to various templates, according to settings or layout options -->
-
-<f:switch expression="{settings.layout.name}"> 
-  
-  <f:case value="newsletter-plain">{f:render(partial:'List/Item-newsletter-plain', arguments:'{_all}')}</f:case>
-  <f:case value="card">{f:render(partial:'List/Item-card', arguments:'{_all}')}</f:case>
-  <f:case value="carousel">{f:render(partial:'List/Item-carousel', arguments:'{_all}')}</f:case>
-  <f:case value="carousel-bigtext">{f:render(partial:'List/Item-carousel-bigtext', arguments:'{_all}')}</f:case>
-  <f:defaultCase>{f:render(partial:'List/Item-default', arguments:'{_all}')}</f:defaultCase>
-
+      data-namespace-typo3-fluid="true">
+<f:comment>Dispatcher: renders the item partial that matches settings.layout.name</f:comment>
+<f:switch expression="{settings.layout.name}">
+    <f:case value="newsletter-plain">{f:render(partial: 'List/Item-newsletter-plain', arguments: _all)}</f:case>
+    <f:case value="card">{f:render(partial: 'List/Item-card', arguments: _all)}</f:case>
+    <f:case value="carousel">{f:render(partial: 'List/Item-carousel', arguments: _all)}</f:case>
+    <f:case value="carousel-bigtext">{f:render(partial: 'List/Item-carousel-bigtext', arguments: _all)}</f:case>
+    <f:case value="magazine">{f:render(partial: 'List/Item-modern', arguments: _all)}</f:case>
+    <f:case value="overlay">{f:render(partial: 'List/Item-modern', arguments: _all)}</f:case>
+    <f:case value="bento">{f:render(partial: 'List/Item-modern', arguments: _all)}</f:case>
+    <f:case value="timeline">{f:render(partial: 'List/Item-modern', arguments: _all)}</f:case>
+    <f:case value="press">{f:render(partial: 'List/Item-modern', arguments: _all)}</f:case>
+    <f:defaultCase>{f:render(partial: 'List/Item-default', arguments: _all)}</f:defaultCase>
 </f:switch>
-
-  
 </html>

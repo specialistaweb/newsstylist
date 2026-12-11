@@ -1,121 +1,196 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2030-06-16T11:47:18Z" product-name="news">
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:newsstylist/Resources/Private/Language/locallang_be.xlf" date="2026-11-19T00:00:00Z" product-name="newsstylist">
 		<header/>
 		<body>
-			<trans-unit id="flexforms_tab.newsstylist" xml:space="preserve">
+			<trans-unit id="flexforms_tab.newsstylist" resname="flexforms_tab.newsstylist">
 				<source>News StyList</source>
 			</trans-unit>
-			<trans-unit id="flexforms_tab.swiperslider" xml:space="preserve">
-				<source>Swiperslider</source>
+			<trans-unit id="flexforms_tab.swiperslider" resname="flexforms_tab.swiperslider">
+				<source>Swiper slider</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.layout_name" xml:space="preserve">
-				<source>Layout</source>
+			<trans-unit id="flexforms_newsstylist.layout_name" resname="flexforms_newsstylist.layout_name">
+				<source>Layout (Magazine, Overlay, Bento, Timeline and Press are modern CSS-only layouts: the Swiper slider is ignored for them)</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.layout_menuCardItems" xml:space="preserve">
-				<source>Items per row (static output, when slider is not enabled!)</source>
+			<trans-unit id="flexforms_newsstylist.layout_menuCardItems" resname="flexforms_newsstylist.layout_menuCardItems">
+				<source>Items per row (cards and overlay cards, when the slider is not enabled; fewer on tablets and phones)</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_activate" xml:space="preserve">
-				<source>Enable swiper slider</source>
+			<trans-unit id="flexforms_newsstylist.swiper_activate" resname="flexforms_newsstylist.swiper_activate">
+				<source>Enable Swiper slider (classic layouts only)</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_scroll" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.swiper_scroll" resname="flexforms_newsstylist.swiper_scroll">
 				<source>Slider effects</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_itemsPerSlide" xml:space="preserve">
-				<source>Items per slide (only for 'Default, responsive' and 'coverwflow' / the others: set Additional > Max record displayed and Items per page)</source>
+			<trans-unit id="flexforms_newsstylist.swiper_itemsPerSlide" resname="flexforms_newsstylist.swiper_itemsPerSlide">
+				<source>Items per slide (for 'Responsive' and 'Coverflow'; for the other effects use Additional &gt; Max records displayed)</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_background" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.swiper_background" resname="flexforms_newsstylist.swiper_background">
 				<source>Background color</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_carouselHeight" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.swiper_carouselHeight" resname="flexforms_newsstylist.swiper_carouselHeight">
 				<source>Carousel height, px (range: 100-1200)</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_autoplay" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.swiper_autoplay" resname="flexforms_newsstylist.swiper_autoplay">
 				<source>Autoplay</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_speed" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.swiper_speed" resname="flexforms_newsstylist.swiper_speed">
 				<source>Transition speed (ms)</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_delay" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.swiper_delay" resname="flexforms_newsstylist.swiper_delay">
 				<source>Delay (ms)</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_showarrows" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.swiper_showarrows" resname="flexforms_newsstylist.swiper_showarrows">
 				<source>Show arrows</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_controlsposition" xml:space="preserve">
-				<source>Arrows position</source>
+			<trans-unit id="flexforms_newsstylist.swiper_controlsposition" resname="flexforms_newsstylist.swiper_controlsposition">
+				<source>Controls position</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_mousewheel" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.swiper_mousewheel" resname="flexforms_newsstylist.swiper_mousewheel">
 				<source>Enable mousewheel</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_keyboard" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.swiper_keyboard" resname="flexforms_newsstylist.swiper_keyboard">
 				<source>Enable keyboard</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.swiper_shownavigation" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.swiper_shownavigation" resname="flexforms_newsstylist.swiper_shownavigation">
 				<source>Show navigation bullets</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.layout_headLineOnTop" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.layout_headLineOnTop" resname="flexforms_newsstylist.layout_headLineOnTop">
 				<source>Headline on top before row image+text</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.layout_additionalInfoFirst" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.layout_additionalInfoFirst" resname="flexforms_newsstylist.layout_additionalInfoFirst">
 				<source>Extra info first, before Title</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.layout_colImage" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.layout_colImage" resname="flexforms_newsstylist.layout_colImage">
 				<source>Default: Image column size (style)</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.layout_colText" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.layout_colText" resname="flexforms_newsstylist.layout_colText">
 				<source>Default: Text columns size (style)</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.layout_imageRight" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.layout_imageRight" resname="flexforms_newsstylist.layout_imageRight">
 				<source>Push the image on right, after the text</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.svgicon_width" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.svgicon_width" resname="flexforms_newsstylist.svgicon_width">
 				<source>SVG icon width (pixels)</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.svgicon_height" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.svgicon_height" resname="flexforms_newsstylist.svgicon_height">
 				<source>SVG icon height (pixels)</source>
 			</trans-unit>
-	                <trans-unit id="flexforms_newsstylist.show_author" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.show_author" resname="flexforms_newsstylist.show_author">
 				<source>Show author</source>
 			</trans-unit>
-        	        <trans-unit id="flexforms_newsstylist.show_categories" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.show_categories" resname="flexforms_newsstylist.show_categories">
 				<source>Show categories</source>
 			</trans-unit>
-            		<trans-unit id="flexforms_newsstylist.show_tags" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.show_tags" resname="flexforms_newsstylist.show_tags">
 				<source>Show tags</source>
 			</trans-unit>
-            		<trans-unit id="flexforms_newsstylist.show_moreLink" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.show_moreLink" resname="flexforms_newsstylist.show_moreLink">
 				<source>Show more Link</source>
 			</trans-unit>
-            		<trans-unit id="flexforms_newsstylist.moreLinkLabel" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.moreLinkLabel" resname="flexforms_newsstylist.moreLinkLabel">
 				<source>Override more link label</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.show_Image" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.show_Image" resname="flexforms_newsstylist.show_Image">
 				<source>Show Image</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.show_headLine" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.show_headLine" resname="flexforms_newsstylist.show_headLine">
 				<source>Show headline</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.show_lead" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.show_lead" resname="flexforms_newsstylist.show_lead">
 				<source>Show teaser</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.show_extraInfo" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.show_extraInfo" resname="flexforms_newsstylist.show_extraInfo">
 				<source>Show extra info</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.show_extraIcons" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.show_extraIcons" resname="flexforms_newsstylist.show_extraIcons">
 				<source>Show extra svg icons</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.show_extraTime" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.show_extraTime" resname="flexforms_newsstylist.show_extraTime">
 				<source>Show extra time</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.layout_moreLink" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.layout_moreLink" resname="flexforms_newsstylist.layout_moreLink">
 				<source>More link aspect</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.displayDummyIfNoMedia" xml:space="preserve">
+			<trans-unit id="flexforms_newsstylist.displayDummyIfNoMedia" resname="flexforms_newsstylist.displayDummyIfNoMedia">
 				<source>Display dummy image if no media found</source>
 			</trans-unit>
-			<trans-unit id="flexforms_newsstylist.layout_dateFormat" xml:space="preserve">
-				<source>Date format strfime php function (see: https://www.php.net/manual/en/function.strftime.php) ie. %d %B %Y %H:%M</source>
+			<trans-unit id="flexforms_newsstylist.layout_dateFormat" resname="flexforms_newsstylist.layout_dateFormat">
+				<source>Date format: PHP date() format (d/m/Y H:i) or strftime-like format with % (%d %B %Y %H:%M)</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.default" resname="flexforms_newsstylist.layout_name.default">
+				<source>Default</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.card" resname="flexforms_newsstylist.layout_name.card">
+				<source>Cards (menu card style)</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.carousel" resname="flexforms_newsstylist.layout_name.carousel">
+				<source>Carousel</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.carousel-bigtext" resname="flexforms_newsstylist.layout_name.carousel-bigtext">
+				<source>Carousel big text centered</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.newsletter-plain" resname="flexforms_newsstylist.layout_name.newsletter-plain">
+				<source>Newsletter plain output</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.magazine" resname="flexforms_newsstylist.layout_name.magazine">
+				<source>Magazine (first news large)</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.overlay" resname="flexforms_newsstylist.layout_name.overlay">
+				<source>Overlay cards (title on the image)</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.bento" resname="flexforms_newsstylist.layout_name.bento">
+				<source>Bento grid</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.timeline" resname="flexforms_newsstylist.layout_name.timeline">
+				<source>Timeline</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.press" resname="flexforms_newsstylist.layout_name.press">
+				<source>Press list (text only, large date)</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_moreLink.button" resname="flexforms_newsstylist.layout_moreLink.button">
+				<source>Button</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_moreLink.text" resname="flexforms_newsstylist.layout_moreLink.text">
+				<source>Text only</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio.3x2" resname="flexforms_newsstylist.layout_imageRatio.3x2">
+				<source>3:2</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio.16x9" resname="flexforms_newsstylist.layout_imageRatio.16x9">
+				<source>16:9 (wide)</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio.4x3" resname="flexforms_newsstylist.layout_imageRatio.4x3">
+				<source>4:3</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio.1x1" resname="flexforms_newsstylist.layout_imageRatio.1x1">
+				<source>1:1 (square)</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio.original" resname="flexforms_newsstylist.layout_imageRatio.original">
+				<source>Original (no cropping)</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio" resname="flexforms_newsstylist.layout_imageRatio">
+				<source>Image aspect ratio (default and card layouts): the image is cropped so that all news have the same height</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_scroll.responsive" resname="flexforms_newsstylist.swiper_scroll.responsive">
+				<source>Default, slide responsive</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_scroll.oneSlideFade" resname="flexforms_newsstylist.swiper_scroll.oneSlideFade">
+				<source>Fade, 1 item per slide</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_scroll.flip" resname="flexforms_newsstylist.swiper_scroll.flip">
+				<source>Flip, 1 item per slide</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_scroll.coverflow" resname="flexforms_newsstylist.swiper_scroll.coverflow">
+				<source>Coverflow</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_scroll.watchSlidesVisibility" resname="flexforms_newsstylist.swiper_scroll.watchSlidesVisibility">
+				<source>Free scroll, fixed width</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_controlsposition.bottom" resname="flexforms_newsstylist.swiper_controlsposition.bottom">
+				<source>Bottom</source>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_controlsposition.inside" resname="flexforms_newsstylist.swiper_controlsposition.inside">
+				<source>Inside</source>
 			</trans-unit>
 		</body>
 	</file>

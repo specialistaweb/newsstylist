@@ -1,39 +1,27 @@
 <?php
 
-/***************************************************************
- * Extension Manager/Repository config file for ext "newsstylist".
- *
- * Auto generated 30-11-2024 18:54
- *
- * Manual updates:
- * Only the data in the array - everything else is removed by next
- * writing. "version" and "dependencies" must not be touched!
- ***************************************************************/
-
-$EM_CONF[$_EXTKEY] = array (
-  'title' => 'News StyList',
-  'description' => 'Extends news system, list view, with 5 layouts and several options to repositioning the objects; swiperlider included',
-  'category' => 'plugin',
-  'version' => '14.0.3',
-  'state' => 'stable',
-  'uploadfolder' => false,
-  'clearcacheonload' => false,
-  'author' => 'Giulia Tuveri (specialistaweb.it)',
-  'author_email' => 'gt@specialistaweb.it',
-  'author_company' => 'specialistaweb.it',
-  'constraints' =>
-  array (
-    'depends' =>
-    array (
-      'typo3' => '13.4.0-14.4.99',
-      'bootstrap_package' => '15.0.0-16.4.99',
-      'news' => '14.0.0-14.4.99',
-    ),
-    'conflicts' =>
-    array (
-    ),
-    'suggests' =>
-    array (
-    ),
-  ),
-);
+$EM_CONF[$_EXTKEY] = [
+    'title' => 'News StyList',
+    'description' => 'List view layouts for EXT:news: default, cards, carousel, newsletter, magazine, overlay cards, bento, timeline and press list, with several display options and an optional Swiper slider.',
+    'category' => 'fe',
+    'version' => '14.1.0',
+    'state' => 'stable',
+    'author' => 'Giulia Tuveri',
+    'author_email' => 'gt@specialistaweb.it',
+    'author_company' => 'Specialistaweb',
+    'constraints' => [
+        'depends' => [
+            'php' => '8.1.0-8.5.99',
+            'typo3' => '12.4.0-14.4.99',
+            'bootstrap_package' => '15.0.0-16.99.99',
+            'news' => '13.0.0-14.99.99',
+        ],
+        'conflicts' => [],
+        'suggests' => [],
+    ],
+    'autoload' => [
+        'psr-4' => [
+            'SpecialistaWeb\\Newsstylist\\' => 'Classes/',
+        ],
+    ],
+];

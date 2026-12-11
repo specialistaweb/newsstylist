@@ -1,8 +1,6 @@
 // variables for newsstylist
 @import 'variables';
 
-// swiper slider original styles and variables
-@import 'swiper';
 
 // override swiper styles
 @import 'override';
@@ -20,3 +18,6 @@
 @import 'oneSlideFade';
 @import 'paginator';
 @import 'swiper-container';
+@import 'image-ratio';
+@import 'swiper14';
+@import 'modern-skin';

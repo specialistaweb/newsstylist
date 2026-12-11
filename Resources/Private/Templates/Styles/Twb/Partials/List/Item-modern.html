@@ -1,0 +1,54 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      xmlns:n="http://typo3.org/ns/GeorgRinger/News/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+<f:comment>
+    Modern layouts (magazine, overlay, bento, timeline, press).
+    One markup for all of them; the look is defined in Resources/Public/Css/newsstylist.css (.nsl-*).
+    The title link covers the whole card (::after); the "more" link is visual only (out of the tab order),
+    so keyboard and screen reader users get exactly one link per news.
+</f:comment>
+<n:excludeDisplayedNews newsItem="{newsItem}" />
+<f:variable name="media" value="{newsItem.mediaPreviews.0}" />
+<f:variable name="withImage" value="{f:if(condition: '{settings.show.Image} && {settings.layout.name} != \'press\'', then: 1, else: 0)}" />
+<f:variable name="hasMedia" value="{f:if(condition: '{withImage} && ({media} || {settings.displayDummyIfNoMedia})', then: 1, else: 0)}" />
+<article class="nsl-item{f:if(condition: hasMedia, else: ' nsl-noimg')}{f:if(condition: newsItem.istopnews, then: ' nsl-top')} articletype-{newsItem.type}" itemscope="itemscope" itemtype="https://schema.org/Article">
+    <time class="nsl-dot" datetime="{f:format.date(date: newsItem.datetime, format: 'c')}" aria-hidden="true">{f:format.date(date: newsItem.datetime, format: '%d')}<small>{f:format.date(date: newsItem.datetime, format: '%b')}</small></time>
+    <div class="nsl-card">
+        <f:if condition="{hasMedia}">
+            <div class="nsl-media">
+                <f:if condition="{media}">
+                    <f:then>
+                        <f:media file="{media}" width="900" loading="lazy" decoding="async" />
+                    </f:then>
+                    <f:else>
+                        <f:image src="{settings.list.media.dummyImage}" width="900" alt="" loading="lazy" />
+                    </f:else>
+                </f:if>
+            </div>
+        </f:if>
+        <div class="nsl-body">
+            <f:if condition="{settings.show.extraInfo}">
+                <p class="nsl-meta">
+                    <f:if condition="{settings.show.Categories} && {newsItem.firstCategory}">
+                        <span class="nsl-cat">{newsItem.firstCategory.title}</span>
+                    </f:if>
+                    <f:if condition="{settings.show.extraTime}">
+                        <time class="nsl-date" itemprop="datePublished" datetime="{f:format.date(date: newsItem.datetime, format: 'c')}">{f:format.date(date: newsItem.datetime, format: settings.layout.dateFormat)}</time>
+                    </f:if>
+                    <f:if condition="{settings.show.Author} && {newsItem.author}">
+                        <span class="nsl-author" itemprop="author">{newsItem.author}</span>
+                    </f:if>
+                </p>
+            </f:if>
+            <h3 class="nsl-title" itemprop="headline"><n:link newsItem="{newsItem}" settings="{settings}">{newsItem.title}</n:link></h3>
+            <f:if condition="{settings.show.lead}">
+                <f:variable name="teaser" value="{f:if(condition: newsItem.teaser, then: newsItem.teaser, else: newsItem.bodytext)}" />
+                <p class="nsl-teaser" itemprop="description">{teaser -> f:format.stripTags() -> f:format.crop(maxCharacters: '{f:if(condition: settings.cropMaxCharacters, then: settings.cropMaxCharacters, else: 180)}', respectWordBoundaries: 1)}</p>
+            </f:if>
+            <f:if condition="{settings.show.moreLink}">
+                <n:link newsItem="{newsItem}" settings="{settings}" class="nsl-more" tabindex="-1" aria-hidden="true"><f:if condition="{settings.layout.moreLinkLabel}"><f:then>{settings.layout.moreLinkLabel}</f:then><f:else><f:translate key="more-link" extensionName="News" /></f:else></f:if></n:link>
+            </f:if>
+        </div>
+    </div>
+</article>
+</html>

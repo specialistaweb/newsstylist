@@ -1,117 +1,104 @@
-# customsubcategory=scss=Scss path
 # customsubcategory=layout=Layout
-# customsubcategory=columns size=Columns size
+# customsubcategory=columns=Columns size
 # customsubcategory=show=Display options
-# customsubcategory=svg=Svg size
+# customsubcategory=svg=SVG icon size
+# customsubcategory=swiperslider=Swiper slider
 
-// constants
 plugin.tx_newsstylist {
+    view {
+        # cat=plugin.tx_newsstylist/file/100; type=string; label=Path to the template root (Fluid), loaded with key 150
+        templateRootPath = EXT:newsstylist/Resources/Private/Templates/Styles/Twb/Templates/
+        # cat=plugin.tx_newsstylist/file/110; type=string; label=Path to the partial root (Fluid), loaded with key 150
+        partialRootPath = EXT:newsstylist/Resources/Private/Templates/Styles/Twb/Partials/
+    }
 
-  settings {
+    settings {
+        # cat=plugin.tx_newsstylist/layout/200; type=options[Default=default,Cards=card,Carousel=carousel,Carousel big text=carousel-bigtext,Newsletter plain output=newsletter-plain,Magazine=magazine,Overlay cards=overlay,Bento grid=bento,Timeline=timeline,Press list=press]; label=Layout (default, the plugin can override it)
+        layout.name = default
 
-      # cat=plugin.tx_newsstylist/scss/101; type=string; label=Path to template SCSS folder
-      ScssPath = EXT:newsstylist/Resources/Public/Scss/Theme/
+        # cat=plugin.tx_newsstylist/layout/205; type=boolean; label=Headline on top, before text and image
+        layout.headLineOnTop = 0
 
-      # cat=plugin.tx_newsstylist/css/101; type=string; label=Path to template Css folder
-      CssPath = EXT:newsstylist/Resources/Public/Css/
+        # cat=plugin.tx_newsstylist/layout/210; type=options[1=1,2=2,3=3,4=4,5=5,6=6]; label=Items per row (cards, static view)
+        layout.menuCardItems = 1
 
-      # cat=plugin.tx_newsstylist/scss/101; type=string; label=Path to template Javascript folder
-      JavascriptPath = EXT:newsstylist/Resources/Public/Javascript/
-      
-      # cat=plugin.tx_newsstylist/layout/200; type=options[default=default,newsletter plain output=newsletter-plain, card (toDO)=card]; label=Layout name, select any
-      layout.name = default
-    
-      # cat=plugin.tx_newsstylist/layout/210; type=boolean; label=title on top, before text (left or right) and image (left or right)
-      layout.headLineOnTop = 0
+        # cat=plugin.tx_newsstylist/layout/211; type=string; label=Date format (PHP date or strftime-like with %)
+        layout.dateFormat = %d/%m/%Y %H:%M
 
-      # cat=plugin.tx_newsstylist/layout/210;  type=options[1=1,2=2,3=3,4=4]; label=Items per row (static view)
-      layout.menuCardItems = 1
+        # cat=plugin.tx_newsstylist/layout/212; type=boolean; label=Additional information before the headline
+        layout.additionalInfoFirst = 0
 
-      # cat=plugin.tx_newsstylist/layout/211; type=string; label=Date format
-      layout.dateFormat = %d/%m/%Y %H:%M
+        # cat=plugin.tx_newsstylist/layout/215; type=boolean; label=Image on the right side
+        layout.imageRight = 0
 
-      # cat=plugin.tx_newsstylist/layout/212; type=boolean; label=Prints out the additional-infos before  the title
-      layout.additionalInfoFirst = 0
-    
-      # cat=plugin.tx_newsstylist/layout/215; type=boolean; label=Prints out the Image on the right side
-      layout.imageRight = 0
-    
-      # cat=plugin.tx_newsstylist/layout/220; type=options[button=button,text=text]; label=More link layout - button or text only
-      layout.moreLink = button
-      
-      # cat=plugin.tx_newsstylist/columns size/250; type=string; label=Image column style - adjust respect the next input field
-      layout.colImage = col-md-3
+        # cat=plugin.tx_newsstylist/layout/220; type=options[Button=button,Text=text]; label=More link style
+        layout.moreLink = button
 
-      # cat=plugin.tx_newsstylist/columns size/260; type=string; label=Text column style - adjust respect the previous input field
-      layout.colText = col-md-9
+        # cat=plugin.tx_newsstylist/layout/225; type=string; label=More link label (empty = label of EXT:news)
+        layout.moreLinkLabel =
 
-      # cat=plugin.tx_newsstylist/show/300; type=boolean; label=Show or not the extra icons
-      show.extraIcons = 1
+        # cat=plugin.tx_newsstylist/layout/230; type=options[3:2=3x2,16:9=16x9,4:3=4x3,1:1=1x1,Original (no cropping)=original]; label=Image aspect ratio (default and card layouts)
+        layout.imageRatio = 3x2
 
-      # cat=plugin.tx_newsstylist/show/310; type=boolean; label=Show or not the Image
-      show.Image = 1
-      
-      # cat=plugin.tx_newsstylist/show/315; type=boolean; label=Show or not dummy image if no media
-      displayDummyIfNoMedia = 1
+        # cat=plugin.tx_newsstylist/columns/250; type=string; label=Image column class
+        layout.colImage = col-md-3
 
-      # cat=plugin.tx_newsstylist/show/320; type=boolean; label=Show or not "more link"
-      show.moreLink = 1
+        # cat=plugin.tx_newsstylist/columns/260; type=string; label=Text column class
+        layout.colText = col-md-9
 
-       # cat=plugin.tx_newsstylist/show/330; type=boolean; label=Show or not the headline
-      show.headLine = 1
-      
-       # cat=plugin.tx_newsstylist/show/340; type=boolean; label=Show or not the additional Infos, alias "extraInfo"
-      show.extraInfo = 1
+        # cat=plugin.tx_newsstylist/show/300; type=boolean; label=Show icons in the additional information
+        show.extraIcons = 1
+        # cat=plugin.tx_newsstylist/show/310; type=boolean; label=Show image
+        show.Image = 1
+        # cat=plugin.tx_newsstylist/show/315; type=boolean; label=Show dummy image if no media
+        displayDummyIfNoMedia = 1
+        # cat=plugin.tx_newsstylist/show/320; type=boolean; label=Show more link
+        show.moreLink = 1
+        # cat=plugin.tx_newsstylist/show/330; type=boolean; label=Show headline (legacy layouts)
+        show.headLine = 1
+        # cat=plugin.tx_newsstylist/show/340; type=boolean; label=Show additional information (date, author, categories, tags)
+        show.extraInfo = 1
+        # cat=plugin.tx_newsstylist/show/341; type=boolean; label=Show categories
+        show.Categories = 1
+        # cat=plugin.tx_newsstylist/show/342; type=boolean; label=Show tags
+        show.Tags = 1
+        # cat=plugin.tx_newsstylist/show/343; type=boolean; label=Show author
+        show.Author = 1
+        # cat=plugin.tx_newsstylist/show/345; type=boolean; label=Show date
+        show.extraTime = 1
+        # cat=plugin.tx_newsstylist/show/350; type=boolean; label=Show teaser
+        show.lead = 1
 
-       # cat=plugin.tx_newsstylist/show/341; type=boolean; label=Show categories
-       show.Categories = 1
+        # cat=plugin.tx_newsstylist/svg/400; type=int+; label=SVG icon width (px)
+        svgicon.width = 18
+        # cat=plugin.tx_newsstylist/svg/410; type=int+; label=SVG icon height (px)
+        svgicon.height = 18
 
-       # cat=plugin.tx_newsstylist/show/342; type=boolean; label=Show tags
-       show.Tags = 1
-
-       # cat=plugin.tx_newsstylist/show/343; type=boolean; label=Show Author
-       show.Author = 1
-
-       # cat=plugin.tx_newsstylist/show/345; type=boolean; label=Show or not time field
-       show.extraTime = 1
-
-       # cat=plugin.tx_newsstylist/show/350; type=boolean; label=Show or not lead field
-       show.lead = 1
-
-       # cat=plugin.tx_newsstylist/svg/400; type=string; label=Svg icon width (pixels)
-       svgicon.width = 18
-
-       # cat=plugin.tx_newsstylist/svg/400; type=string; label=Svg icon height  (pixels)
-       svgicon.height = 18
-
-       # cat=plugin.tx_newsstylist/swiperslider/500; type=bool; label=enable swiper slider
-       swiper.enable = 1
-
-       # cat=plugin.tx_newsstylist/swiperslider/500; type=bool; label=autoplay
-       swiper.autoplay = 1
-
-       # cat=plugin.tx_newsstylist/swiperslider/500;  type=input; label=autoplay delay
-       swiper.delay = 1500
-
-       # cat=plugin.tx_newsstylist/swiperslider/500;  type=input; label=speed
-       swiper.speed = 1500
-
-       # cat=plugin.tx_newsstylist/swiperslider/500;  type=options[Default=responsive,Fade=oneSlideFade,Flip=flip,Coverflow=coverflow,Fixed width,watchSlidesVisibility]; label=effect
-       swiper.scroll = responsive
-
-       # cat=plugin.tx_newsstylist/swiperslider/500;  type=options[1=1,2=2,3=3,4=4,5=5,6=6]; label=Items per slide (only for multiview slides)
-       swiper.itemsPerSlide = 4
-
-       # cat=plugin.tx_newsstylist/swiperslider/500; type=bool; label=Show arrows
-       swiper.showarrows = 1
-
-       # cat=plugin.tx_newsstylist/swiperslider/500; type=bool; label=Enable mousewheel
-       swiper.mousewheel = 1
-
-       # cat=plugin.tx_newsstylist/swiperslider/500; type=bool; label=Enable keyboard
-       swiper.keyboard = 1
-
-       # cat=plugin.tx_newsstylist/swiperslider/500; type=bool; label=Show navigation (bullets)
-       swiper.shownavigation = 1
+        # cat=plugin.tx_newsstylist/swiperslider/500; type=boolean; label=Enable Swiper slider by default (classic layouts only)
+        swiper.activate = 0
+        # cat=plugin.tx_newsstylist/swiperslider/505; type=options[Responsive=responsive,Fade=oneSlideFade,Flip=flip,Coverflow=coverflow,Free scroll=watchSlidesVisibility]; label=Effect
+        swiper.scroll = responsive
+        # cat=plugin.tx_newsstylist/swiperslider/510; type=options[1=1,2=2,3=3,4=4,5=5,6=6]; label=Items per slide
+        swiper.itemsPerSlide = 3
+        # cat=plugin.tx_newsstylist/swiperslider/515; type=boolean; label=Autoplay
+        swiper.autoplay = 1
+        # cat=plugin.tx_newsstylist/swiperslider/520; type=int+; label=Autoplay delay (ms)
+        swiper.delay = 2000
+        # cat=plugin.tx_newsstylist/swiperslider/525; type=int+; label=Speed (ms)
+        swiper.speed = 1200
+        # cat=plugin.tx_newsstylist/swiperslider/530; type=color; label=Slide background
+        swiper.background = #ffffff
+        # cat=plugin.tx_newsstylist/swiperslider/535; type=int+; label=Carousel height (px)
+        swiper.carouselHeight = 420
+        # cat=plugin.tx_newsstylist/swiperslider/540; type=options[Bottom=bottom,Inside=inside]; label=Controls position
+        swiper.controlsposition = bottom
+        # cat=plugin.tx_newsstylist/swiperslider/545; type=boolean; label=Show arrows
+        swiper.showarrows = 1
+        # cat=plugin.tx_newsstylist/swiperslider/550; type=boolean; label=Show bullets
+        swiper.shownavigation = 1
+        # cat=plugin.tx_newsstylist/swiperslider/555; type=boolean; label=Mousewheel control
+        swiper.mousewheel = 1
+        # cat=plugin.tx_newsstylist/swiperslider/560; type=boolean; label=Keyboard control
+        swiper.keyboard = 1
     }
 }

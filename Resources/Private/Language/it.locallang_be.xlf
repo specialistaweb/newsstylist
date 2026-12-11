@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="it" datatype="plaintext" original="EXT:newsstylist/Resources/Private/Language/locallang_be.xlf" date="2026-11-19T00:00:00Z" product-name="newsstylist">
+		<header/>
+		<body>
+			<trans-unit id="flexforms_tab.newsstylist" resname="flexforms_tab.newsstylist">
+				<source>News StyList</source>
+				<target state="translated">News StyList</target>
+			</trans-unit>
+			<trans-unit id="flexforms_tab.swiperslider" resname="flexforms_tab.swiperslider">
+				<source>Swiper slider</source>
+				<target state="translated">Slider Swiper</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name" resname="flexforms_newsstylist.layout_name">
+				<source>Layout (Magazine, Overlay, Bento, Timeline and Press are modern CSS-only layouts: the Swiper slider is ignored for them)</source>
+				<target state="translated">Layout (Magazine, Overlay, Bento, Timeline e Comunicati sono layout moderni solo CSS: lo slider Swiper viene ignorato)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_menuCardItems" resname="flexforms_newsstylist.layout_menuCardItems">
+				<source>Items per row (cards and overlay cards, when the slider is not enabled; fewer on tablets and phones)</source>
+				<target state="translated">Elementi per riga (card e card con titolo sull'immagine, senza slider; su tablet e cellulare meno elementi)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_activate" resname="flexforms_newsstylist.swiper_activate">
+				<source>Enable Swiper slider (classic layouts only)</source>
+				<target state="translated">Attiva lo slider Swiper (solo layout classici)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_scroll" resname="flexforms_newsstylist.swiper_scroll">
+				<source>Slider effects</source>
+				<target state="translated">Effetto dello slider</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_itemsPerSlide" resname="flexforms_newsstylist.swiper_itemsPerSlide">
+				<source>Items per slide (for 'Responsive' and 'Coverflow'; for the other effects use Additional &gt; Max records displayed)</source>
+				<target state="translated">Elementi per slide (per 'Responsive' e 'Coverflow'; per gli altri effetti usare Aggiuntivo &gt; Numero massimo di record)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_background" resname="flexforms_newsstylist.swiper_background">
+				<source>Background color</source>
+				<target state="translated">Colore di sfondo</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_carouselHeight" resname="flexforms_newsstylist.swiper_carouselHeight">
+				<source>Carousel height, px (range: 100-1200)</source>
+				<target state="translated">Altezza del carousel in px (100-1200)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_autoplay" resname="flexforms_newsstylist.swiper_autoplay">
+				<source>Autoplay</source>
+				<target state="translated">Riproduzione automatica</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_speed" resname="flexforms_newsstylist.swiper_speed">
+				<source>Transition speed (ms)</source>
+				<target state="translated">Velocità di transizione (ms)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_delay" resname="flexforms_newsstylist.swiper_delay">
+				<source>Delay (ms)</source>
+				<target state="translated">Ritardo (ms)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_showarrows" resname="flexforms_newsstylist.swiper_showarrows">
+				<source>Show arrows</source>
+				<target state="translated">Mostra le frecce</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_controlsposition" resname="flexforms_newsstylist.swiper_controlsposition">
+				<source>Controls position</source>
+				<target state="translated">Posizione dei controlli</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_mousewheel" resname="flexforms_newsstylist.swiper_mousewheel">
+				<source>Enable mousewheel</source>
+				<target state="translated">Abilita la rotella del mouse</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_keyboard" resname="flexforms_newsstylist.swiper_keyboard">
+				<source>Enable keyboard</source>
+				<target state="translated">Abilita la tastiera</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_shownavigation" resname="flexforms_newsstylist.swiper_shownavigation">
+				<source>Show navigation bullets</source>
+				<target state="translated">Mostra i pallini di navigazione</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_headLineOnTop" resname="flexforms_newsstylist.layout_headLineOnTop">
+				<source>Headline on top before row image+text</source>
+				<target state="translated">Titolo in alto, prima di immagine e testo</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_additionalInfoFirst" resname="flexforms_newsstylist.layout_additionalInfoFirst">
+				<source>Extra info first, before Title</source>
+				<target state="translated">Informazioni aggiuntive prima del titolo</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_colImage" resname="flexforms_newsstylist.layout_colImage">
+				<source>Default: Image column size (style)</source>
+				<target state="translated">Default: classe colonna immagine</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_colText" resname="flexforms_newsstylist.layout_colText">
+				<source>Default: Text columns size (style)</source>
+				<target state="translated">Default: classe colonna testo</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRight" resname="flexforms_newsstylist.layout_imageRight">
+				<source>Push the image on right, after the text</source>
+				<target state="translated">Immagine a destra, dopo il testo</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.svgicon_width" resname="flexforms_newsstylist.svgicon_width">
+				<source>SVG icon width (pixels)</source>
+				<target state="translated">Larghezza icone SVG (px)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.svgicon_height" resname="flexforms_newsstylist.svgicon_height">
+				<source>SVG icon height (pixels)</source>
+				<target state="translated">Altezza icone SVG (px)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.show_author" resname="flexforms_newsstylist.show_author">
+				<source>Show author</source>
+				<target state="translated">Mostra l'autore</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.show_categories" resname="flexforms_newsstylist.show_categories">
+				<source>Show categories</source>
+				<target state="translated">Mostra le categorie</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.show_tags" resname="flexforms_newsstylist.show_tags">
+				<source>Show tags</source>
+				<target state="translated">Mostra i tag</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.show_moreLink" resname="flexforms_newsstylist.show_moreLink">
+				<source>Show more Link</source>
+				<target state="translated">Mostra il link "leggi tutto"</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.moreLinkLabel" resname="flexforms_newsstylist.moreLinkLabel">
+				<source>Override more link label</source>
+				<target state="translated">Testo personalizzato del link "leggi tutto"</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.show_Image" resname="flexforms_newsstylist.show_Image">
+				<source>Show Image</source>
+				<target state="translated">Mostra l'immagine</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.show_headLine" resname="flexforms_newsstylist.show_headLine">
+				<source>Show headline</source>
+				<target state="translated">Mostra il titolo</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.show_lead" resname="flexforms_newsstylist.show_lead">
+				<source>Show teaser</source>
+				<target state="translated">Mostra il testo introduttivo</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.show_extraInfo" resname="flexforms_newsstylist.show_extraInfo">
+				<source>Show extra info</source>
+				<target state="translated">Mostra le informazioni aggiuntive</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.show_extraIcons" resname="flexforms_newsstylist.show_extraIcons">
+				<source>Show extra svg icons</source>
+				<target state="translated">Mostra le icone SVG</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.show_extraTime" resname="flexforms_newsstylist.show_extraTime">
+				<source>Show extra time</source>
+				<target state="translated">Mostra la data</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_moreLink" resname="flexforms_newsstylist.layout_moreLink">
+				<source>More link aspect</source>
+				<target state="translated">Aspetto del link "leggi tutto"</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.displayDummyIfNoMedia" resname="flexforms_newsstylist.displayDummyIfNoMedia">
+				<source>Display dummy image if no media found</source>
+				<target state="translated">Mostra un'immagine segnaposto se manca l'immagine</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_dateFormat" resname="flexforms_newsstylist.layout_dateFormat">
+				<source>Date format: PHP date() format (d/m/Y H:i) or strftime-like format with % (%d %B %Y %H:%M)</source>
+				<target state="translated">Formato data: formato PHP date() (d/m/Y H:i) oppure formato tipo strftime con % (%d %B %Y %H:%M)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.default" resname="flexforms_newsstylist.layout_name.default">
+				<source>Default</source>
+				<target state="translated">Predefinito</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.card" resname="flexforms_newsstylist.layout_name.card">
+				<source>Cards (menu card style)</source>
+				<target state="translated">Card (stile menu card)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.carousel" resname="flexforms_newsstylist.layout_name.carousel">
+				<source>Carousel</source>
+				<target state="translated">Carousel</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.carousel-bigtext" resname="flexforms_newsstylist.layout_name.carousel-bigtext">
+				<source>Carousel big text centered</source>
+				<target state="translated">Carousel con testo grande centrato</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.newsletter-plain" resname="flexforms_newsstylist.layout_name.newsletter-plain">
+				<source>Newsletter plain output</source>
+				<target state="translated">Newsletter (output semplice)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.magazine" resname="flexforms_newsstylist.layout_name.magazine">
+				<source>Magazine (first news large)</source>
+				<target state="translated">Magazine (prima notizia grande)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.overlay" resname="flexforms_newsstylist.layout_name.overlay">
+				<source>Overlay cards (title on the image)</source>
+				<target state="translated">Card con titolo sull'immagine</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.bento" resname="flexforms_newsstylist.layout_name.bento">
+				<source>Bento grid</source>
+				<target state="translated">Griglia bento</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.timeline" resname="flexforms_newsstylist.layout_name.timeline">
+				<source>Timeline</source>
+				<target state="translated">Timeline</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_name.press" resname="flexforms_newsstylist.layout_name.press">
+				<source>Press list (text only, large date)</source>
+				<target state="translated">Elenco comunicati (solo testo, data grande)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_moreLink.button" resname="flexforms_newsstylist.layout_moreLink.button">
+				<source>Button</source>
+				<target state="translated">Pulsante</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_moreLink.text" resname="flexforms_newsstylist.layout_moreLink.text">
+				<source>Text only</source>
+				<target state="translated">Solo testo</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio.3x2" resname="flexforms_newsstylist.layout_imageRatio.3x2">
+				<source>3:2</source>
+				<target state="translated">3:2</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio.16x9" resname="flexforms_newsstylist.layout_imageRatio.16x9">
+				<source>16:9 (wide)</source>
+				<target state="translated">16:9 (panoramica)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio.4x3" resname="flexforms_newsstylist.layout_imageRatio.4x3">
+				<source>4:3</source>
+				<target state="translated">4:3</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio.1x1" resname="flexforms_newsstylist.layout_imageRatio.1x1">
+				<source>1:1 (square)</source>
+				<target state="translated">1:1 (quadrata)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio.original" resname="flexforms_newsstylist.layout_imageRatio.original">
+				<source>Original (no cropping)</source>
+				<target state="translated">Originale (nessun ritaglio)</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.layout_imageRatio" resname="flexforms_newsstylist.layout_imageRatio">
+				<source>Image aspect ratio (default and card layouts): the image is cropped so that all news have the same height</source>
+				<target state="translated">Proporzioni dell'immagine (layout predefinito e card): l'immagine viene ritagliata così tutte le notizie hanno la stessa altezza</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_scroll.responsive" resname="flexforms_newsstylist.swiper_scroll.responsive">
+				<source>Default, slide responsive</source>
+				<target state="translated">Predefinito, scorrimento responsive</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_scroll.oneSlideFade" resname="flexforms_newsstylist.swiper_scroll.oneSlideFade">
+				<source>Fade, 1 item per slide</source>
+				<target state="translated">Dissolvenza, 1 elemento per slide</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_scroll.flip" resname="flexforms_newsstylist.swiper_scroll.flip">
+				<source>Flip, 1 item per slide</source>
+				<target state="translated">Flip, 1 elemento per slide</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_scroll.coverflow" resname="flexforms_newsstylist.swiper_scroll.coverflow">
+				<source>Coverflow</source>
+				<target state="translated">Coverflow</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_scroll.watchSlidesVisibility" resname="flexforms_newsstylist.swiper_scroll.watchSlidesVisibility">
+				<source>Free scroll, fixed width</source>
+				<target state="translated">Scorrimento libero, larghezza fissa</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_controlsposition.bottom" resname="flexforms_newsstylist.swiper_controlsposition.bottom">
+				<source>Bottom</source>
+				<target state="translated">In basso</target>
+			</trans-unit>
+			<trans-unit id="flexforms_newsstylist.swiper_controlsposition.inside" resname="flexforms_newsstylist.swiper_controlsposition.inside">
+				<source>Inside</source>
+				<target state="translated">Dentro lo slider</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

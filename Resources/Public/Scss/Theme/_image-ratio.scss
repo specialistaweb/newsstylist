@@ -1,0 +1,16 @@
+// cropped preview images (settings.layout.imageRatio); TYPO3 already delivers them cropped,
+// aspect-ratio + object-fit keep the box stable for videos, SVG and old processed files
+.ns-ratio-16x9 .ns-img { aspect-ratio: 16 / 9; }
+.ns-ratio-3x2 .ns-img { aspect-ratio: 3 / 2; }
+.ns-ratio-4x3 .ns-img { aspect-ratio: 4 / 3; }
+.ns-ratio-1x1 .ns-img { aspect-ratio: 1 / 1; }
+
+.ns-ratio-16x9 .ns-img,
+.ns-ratio-3x2 .ns-img,
+.ns-ratio-4x3 .ns-img,
+.ns-ratio-1x1 .ns-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}

@@ -1,2 +1,8 @@
+# The set name is kept unchanged from 14.0.x so existing site configurations keep working.
 name: Specialistaweb/newsstylist
-label: News Stylist
+label: 'News StyList'
+dependencies:
+  - georgringer/news
+optionalDependencies:
+  - georgringer/news-twb5
+  - bootstrap-package/full
